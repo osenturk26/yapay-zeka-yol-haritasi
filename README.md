@@ -3,7 +3,7 @@
 Yapay zeka işine girmek isteyen biri için sırayla ne yapılacağı. Her haftanın
 **bitti sayılma şartı** var, o şart sağlanmadan sonrakine geçilmiyor.
 
-[@sifirdanclaude](https://instagram.com/sifirdanclaude)
+[@benoguzhansenturk](https://instagram.com/benoguzhansenturk)
 
 ---
 
@@ -128,7 +128,7 @@ Bu dört hafta temel. Sıradaki konular — izinler, plan modu, kendi komutları
 skills, hooks, MCP — hesapta sırayla anlatılıyor. Her videonun altında o konunun
 dosyası var.
 
-**[@sifirdanclaude](https://instagram.com/sifirdanclaude)**
+**[@benoguzhansenturk](https://instagram.com/benoguzhansenturk)**
 
 ---
 
